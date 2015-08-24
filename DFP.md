@@ -1,0 +1,1 @@
+Customers not having their own account can be invited as "Traffickers" in the Librelio DFP account.
