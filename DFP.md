@@ -7,7 +7,7 @@ You can use either your own account, or Librelio's account as a "trafficker" (re
 
 ### Creating ad units
 
-Ad Units need to be created in the [DFP console](https://www.google.com/dfp)There are 3 different types of ad units inside the Librelio app.
+Ad Units need to be created in the [DFP console](https://www.google.com/dfp). There are 3 different types of ad units inside the Librelio app:
 
 #### Startup interstitial
 
