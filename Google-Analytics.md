@@ -1,0 +1,1 @@
+Google Analytics is used to track the apps. It's currently available only on iOS and Android.
