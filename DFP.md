@@ -1,4 +1,4 @@
-Managing ads displayed in the Librelio is possible using [DoubleClick for Publishers](https://www.google.com/dfp)
+Managing ads displayed in the Librelio apps is possible using [DoubleClick for Publishers](https://www.google.com/dfp)
 
 ### Using a specific account or Librelio's
 
